@@ -1,8 +1,8 @@
 {
   "alerted": {},
-  "last_run": "2026-12-11T05:21:16.890113+00:00",
+  "last_run": "2026-12-12T05:10:36.311155+00:00",
   "last_cheapest": {
-    "usd": 664.76,
+    "usd": 664.09,
     "route": "SJC → Tokyo",
     "origin": "SJC",
     "destination": "NRT",
