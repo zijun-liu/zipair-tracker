@@ -1,14 +1,14 @@
 {
   "alerted": {},
-  "last_run": "2026-12-18T17:25:40.303455+00:00",
+  "last_run": "2026-12-19T03:58:03.457306+00:00",
   "last_cheapest": {
-    "usd": 663.3,
+    "usd": 663.85,
     "route": "SJC → Tokyo",
     "origin": "SJC",
     "destination": "NRT",
     "flight_type": "ROUND_TRIP",
-    "departure_date": "2026-12-30",
-    "return_date": "2027-03-05",
+    "departure_date": "2027-01-01",
+    "return_date": "2027-03-04",
     "formatted_price": "USD 664"
   }
 }
